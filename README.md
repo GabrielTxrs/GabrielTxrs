@@ -33,12 +33,12 @@ Core Technologies:
 
 ## 
 
-<div align = "center">
+<div align="center">
   <a href="https://github.com/GabrielTxrs">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GabrielTxrs&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielTxrs&layout=compact&langs_count=168&theme=dark"/>
+    <img height="180em" src="./profile/stats.svg" alt="GabrielTxrs GitHub stats" />
+    <img height="180em" src="./profile/top-langs.svg" alt="GabrielTxrs top languages" />
+  </a>
 </div>
-
 ## Contact me
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrieltxrs/)
